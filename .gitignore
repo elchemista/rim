@@ -30,3 +30,5 @@ erl_crash.dump
 
 # Language Server temporary files.
 .elixir_ls/
+
+/.lake/

@@ -1,0 +1,13 @@
+name = "rim"
+version = "0.1.0"
+defaultTargets = ["Rim", "social"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "Rim"
+
+[[lean_exe]]
+name = "social"
+root = "Main"
